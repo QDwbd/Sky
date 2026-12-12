@@ -1,13 +1,16 @@
-2026-12-12 01:59:37,643 - /home/runner/work/Sky/Sky/main.py [line:214] - INFO: 爬取开始ing......
-2026-12-12 01:59:39,498 - /home/runner/work/Sky/Sky/main.py [line:228] - INFO: 共获取到 8 条链接.
-2026-12-12 02:00:01,648 - /home/runner/work/Sky/Sky/main.py [line:106] - WARNING: Tg媒体发送失败(0.00MB): {"ok":false,"error_code":400,"description":"Bad Request: PHOTO_INVALID_DIMENSIONS"}
-2026-12-12 02:00:03,271 - /home/runner/work/Sky/Sky/main.py [line:75] - INFO: 图片压缩成功 1.17MB q=90
-2026-12-12 02:00:06,137 - /home/runner/work/Sky/Sky/main.py [line:106] - WARNING: Tg媒体发送失败(0.00MB): {"ok":false,"error_code":400,"description":"Bad Request: PHOTO_INVALID_DIMENSIONS"}
-2026-12-12 02:00:07,798 - /home/runner/work/Sky/Sky/main.py [line:106] - WARNING: Tg媒体发送失败(0.00MB): {"ok":false,"error_code":400,"description":"Bad Request: PHOTO_INVALID_DIMENSIONS"}
-2026-12-12 02:00:21,078 - /home/runner/work/Sky/Sky/main.py [line:106] - WARNING: Tg媒体发送失败(0.00MB): {"ok":false,"error_code":400,"description":"Bad Request: PHOTO_INVALID_DIMENSIONS"}
-2026-12-12 02:00:32,172 - /home/runner/work/Sky/Sky/main.py [line:75] - INFO: 图片压缩成功 1.51MB q=90
-2026-12-12 02:00:38,395 - /home/runner/work/Sky/Sky/main.py [line:106] - WARNING: Tg媒体发送失败(0.00MB): {"ok":false,"error_code":400,"description":"Bad Request: PHOTO_INVALID_DIMENSIONS"}
-2026-12-12 02:00:50,704 - /home/runner/work/Sky/Sky/main.py [line:106] - WARNING: Tg媒体发送失败(0.00MB): {"ok":false,"error_code":400,"description":"Bad Request: PHOTO_INVALID_DIMENSIONS"}
-2026-12-12 02:00:59,988 - /home/runner/work/Sky/Sky/main.py [line:148] - INFO: README.md 已覆盖更新：每日任务
-2026-12-12 02:00:59,988 - /home/runner/work/Sky/Sky/main.py [line:245] - INFO: 已推送最新文章到 Telegram: 每日任务
-2026-12-12 02:00:59,988 - /home/runner/work/Sky/Sky/main.py [line:248] - INFO: 处理完成!
+2026-12-13 00:48:11,820 - /home/runner/work/Sky/Sky/main.py [line:214] - INFO: 爬取开始ing......
+2026-12-13 00:48:19,602 - /home/runner/work/Sky/Sky/main.py [line:228] - INFO: 共获取到 8 条链接.
+2026-12-13 00:48:51,506 - /home/runner/work/Sky/Sky/main.py [line:106] - WARNING: Tg媒体发送失败(0.00MB): {"ok":false,"error_code":400,"description":"Bad Request: PHOTO_INVALID_DIMENSIONS"}
+2026-12-13 00:48:54,131 - /home/runner/work/Sky/Sky/main.py [line:75] - INFO: 图片压缩成功 1.17MB q=90
+2026-12-13 00:48:55,827 - /home/runner/work/Sky/Sky/main.py [line:108] - ERROR: Tg媒体异常: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-13 00:48:57,449 - /home/runner/work/Sky/Sky/main.py [line:106] - WARNING: Tg媒体发送失败(0.00MB): {"ok":false,"error_code":400,"description":"Bad Request: PHOTO_INVALID_DIMENSIONS"}
+2026-12-13 00:48:59,818 - /home/runner/work/Sky/Sky/main.py [line:106] - WARNING: Tg媒体发送失败(0.00MB): {"ok":false,"error_code":400,"description":"Bad Request: PHOTO_INVALID_DIMENSIONS"}
+2026-12-13 00:49:18,572 - /home/runner/work/Sky/Sky/main.py [line:108] - ERROR: Tg媒体异常: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-13 00:49:36,679 - /home/runner/work/Sky/Sky/main.py [line:75] - INFO: 图片压缩成功 1.51MB q=90
+2026-12-13 00:49:40,165 - /home/runner/work/Sky/Sky/main.py [line:32] - ERROR: Tg文本异常: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-13 00:49:45,919 - /home/runner/work/Sky/Sky/main.py [line:106] - WARNING: Tg媒体发送失败(0.00MB): {"ok":false,"error_code":400,"description":"Bad Request: PHOTO_INVALID_DIMENSIONS"}
+2026-12-13 00:49:57,380 - /home/runner/work/Sky/Sky/main.py [line:108] - ERROR: Tg媒体异常: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-13 00:50:02,266 - /home/runner/work/Sky/Sky/main.py [line:106] - WARNING: Tg媒体发送失败(0.00MB): {"ok":false,"error_code":400,"description":"Bad Request: PHOTO_INVALID_DIMENSIONS"}
+2026-12-13 00:50:16,275 - /home/runner/work/Sky/Sky/main.py [line:148] - INFO: README.md 已覆盖更新：每日任务
+2026-12-13 00:50:16,275 - /home/runner/work/Sky/Sky/main.py [line:245] - INFO: 已推送最新文章到 Telegram: 每日任务
+2026-12-13 00:50:16,275 - /home/runner/work/Sky/Sky/main.py [line:248] - INFO: 处理完成!
